@@ -133,5 +133,42 @@ In fact, in industry:
 ## 📅 Day 04 –  
 **Date:** 15-12-2025
 
-**Question 1:**
+**Objective:**
+
+Make your FSM behave more like a real robot by introducing time and non-instant actions.
+
+**What you need to do conceptually:**
+
+- The robot should stay in MOVE_FORWARD for multiple cycles before an obstacle appears.
+
+- When an obstacle appears, the robot should stay in ROTATE for multiple cycles before rotation is considered complete.
+
+- The FSM should not assume anything happens instantly.
+
+- Decisions should be based on conditions becoming true over time, not single-step logic.
+
+**Constraints (important):**
+
+- No math
+
+- No ROS
+
+- No new states
+
+- No classes or refactoring
+
+- Only extend your existing FSM logic
+
+- Use time / counters / persistence, not randomness
+
+**Success condition:**
+When you run the program, you can clearly observe:
+
+- Repeated MOVE_FORWARD prints
+
+- Then repeated ROTATE prints
+
+- Then MOVE_FORWARD again
+
+…all driven by time passing, not scripted steps.
 
